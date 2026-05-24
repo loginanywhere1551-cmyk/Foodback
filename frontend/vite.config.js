@@ -8,7 +8,7 @@ export default defineConfig({
     port: 3000,
     proxy: {
       '/api': {
-        target: 'http://localhost:5000',
+        target: 'import.meta.env.https://backend-sm0d.onrender.com',
         changeOrigin: true,
         secure: false
       }

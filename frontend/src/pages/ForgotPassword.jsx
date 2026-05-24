@@ -17,7 +17,7 @@ const ForgotPassword = () => {
     setLoading(true);
 
     try {
-      const res = await axios.post('/api/auth/forgot-password', { email, role });
+      const res = await api.post('/api/auth/forgot-password', { email, role });
       if (res.data.success) {
         setMessage(res.data.message);
       }

@@ -11,7 +11,7 @@ export const SocketProvider = ({ children }) => {
   const [socket, setSocket] = useState(null);
 
   useEffect(() => {
-    const backendUrl = 'http://localhost:5000';
+    const backendUrl = 'import.meta.env.https://backend-sm0d.onrender.com';
     
     const newSocket = io(backendUrl, {
       transports: ['websocket', 'polling']

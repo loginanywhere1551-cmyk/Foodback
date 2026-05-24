@@ -33,7 +33,7 @@ const Login = () => {
         payload.email = adminEmail;
       }
 
-      const res = await axios.post('/api/auth/login', payload);
+      const res = await api.post('/api/auth/login', payload);
 
       if (res.data.success) {
         localStorage.setItem('token', res.data.token);
